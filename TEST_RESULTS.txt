@@ -1,0 +1,10 @@
+{"students":115,"usableSeats":132,"assigned":115,"initialPenalty":1605,"finalPenalty":0,"samePairs":0,"rollPairs":0,"acceptedSwaps":29,"stop":"Zero soft penalty","elapsedMs":1271,"hardViolations":0}
+{"students":120,"usableSeats":132,"assigned":120,"initialPenalty":1715,"finalPenalty":0,"samePairs":0,"rollPairs":0,"acceptedSwaps":29,"stop":"Zero soft penalty","elapsedMs":1207,"hardViolations":0}
+PASS: feasibility, scoring, eligibility, invalid capacity, duplicate validation, swaps, export and lookup.
+Imported synthetic files: 120 students; 132 usable seats; baseline 1715; optimized 0; hard violations 0.
+Late addition: {"assigned":121,"retained":120,"moved":0,"added":1,"penalty":0,"elapsedMs":10}
+Restricted late addition: {"retained":119,"moved":1,"added":1}
+Occupied seat disabled: {"assigned":121,"retained":120,"moved":1,"penalty":0,"elapsedMs":4}
+PASS: file parsing, rule validation, historical scoring, local repair, rollback, irregular geometry and malformed data.
+PASS: controller routes, room edit, generation, improvement, comparison, approval, lookup and late-change repair.
+Browser visual QA (local preview, synthetic preset): generated 120/120, score 1715 → 0 in 29 improving swaps; verified rendered room grid and score, generated-baseline comparison, late addition retained 120 and moved 0, blocked occupied seat repair, approval and SC999 seat lookup. File parsers were tested using actual sample files in Node. Browser file-picker import, print dialog and mobile layout are not separately verified. The standalone local Chromium launcher was unavailable; browser checks used the managed preview.

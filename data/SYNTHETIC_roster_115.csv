@@ -1,0 +1,116 @@
+rollNo,subject,needsGroundFloor,needsAisle,needsExtraSpace
+"SC101","Data Science",true,true,false
+"SC102","Data Science",true,false,true
+"SC103","Data Science",false,false,false
+"SC104","Data Science",false,true,false
+"SC105","Data Science",false,false,false
+"SC106","Data Science",false,false,false
+"SC107","Data Science",false,false,true
+"SC108","Data Science",false,false,false
+"SC109","Data Science",false,false,false
+"SC110","Data Science",false,false,false
+"SC111","Data Science",false,false,false
+"SC112","Data Science",false,false,false
+"SC113","Data Science",false,false,false
+"SC114","Data Science",false,false,false
+"SC115","Data Science",false,false,false
+"SC116","Computer Science",false,false,false
+"SC117","Computer Science",false,false,false
+"SC118","Computer Science",false,false,false
+"SC119","Computer Science",false,false,false
+"SC120","Computer Science",false,false,false
+"SC121","Computer Science",false,false,false
+"SC122","Computer Science",false,false,false
+"SC123","Computer Science",false,false,false
+"SC124","Computer Science",false,false,false
+"SC125","Computer Science",false,false,false
+"SC126","Computer Science",false,false,false
+"SC127","Computer Science",false,false,false
+"SC128","Computer Science",false,false,false
+"SC129","Computer Science",false,false,false
+"SC130","Computer Science",false,false,false
+"SC131","Statistics",false,false,false
+"SC132","Statistics",false,false,false
+"SC133","Statistics",false,false,false
+"SC134","Statistics",false,false,false
+"SC135","Statistics",false,false,false
+"SC136","Statistics",false,false,false
+"SC137","Statistics",false,false,false
+"SC138","Statistics",false,false,false
+"SC139","Statistics",false,false,false
+"SC140","Statistics",false,false,false
+"SC141","Statistics",false,false,false
+"SC142","Statistics",false,false,false
+"SC143","Statistics",false,false,false
+"SC144","Statistics",false,false,false
+"SC145","Statistics",false,false,false
+"SC146","Data Science",false,false,false
+"SC147","Data Science",false,false,false
+"SC148","Data Science",false,false,false
+"SC149","Data Science",false,false,false
+"SC150","Data Science",false,false,false
+"SC151","Data Science",false,false,false
+"SC152","Data Science",false,false,false
+"SC153","Data Science",false,false,false
+"SC154","Data Science",false,false,false
+"SC155","Data Science",false,false,false
+"SC156","Data Science",false,false,false
+"SC157","Data Science",false,false,false
+"SC158","Data Science",false,false,false
+"SC159","Data Science",false,false,false
+"SC160","Data Science",false,false,false
+"SC161","Computer Science",false,false,false
+"SC162","Computer Science",false,false,false
+"SC163","Computer Science",false,false,false
+"SC164","Computer Science",false,false,false
+"SC165","Computer Science",false,false,false
+"SC166","Computer Science",false,false,false
+"SC167","Computer Science",false,false,false
+"SC168","Computer Science",false,false,false
+"SC169","Computer Science",false,false,false
+"SC170","Computer Science",false,false,false
+"SC171","Computer Science",false,false,false
+"SC172","Computer Science",false,false,false
+"SC173","Computer Science",false,false,false
+"SC174","Computer Science",false,false,false
+"SC175","Computer Science",false,false,false
+"SC176","Statistics",false,false,false
+"SC177","Statistics",false,false,false
+"SC178","Statistics",false,false,false
+"SC179","Statistics",false,false,false
+"SC180","Statistics",false,false,false
+"SC181","Statistics",false,false,false
+"SC182","Statistics",false,false,false
+"SC183","Statistics",false,false,false
+"SC184","Statistics",false,false,false
+"SC185","Statistics",false,false,false
+"SC186","Statistics",false,false,false
+"SC187","Statistics",false,false,false
+"SC188","Statistics",false,false,false
+"SC189","Statistics",false,false,false
+"SC190","Statistics",false,false,false
+"SC191","Data Science",false,false,false
+"SC192","Data Science",false,false,false
+"SC193","Data Science",false,false,false
+"SC194","Data Science",false,false,false
+"SC195","Data Science",false,false,false
+"SC196","Data Science",false,false,false
+"SC197","Data Science",false,false,false
+"SC198","Data Science",false,false,false
+"SC199","Data Science",false,false,false
+"SC200","Data Science",false,false,false
+"SC201","Data Science",false,false,false
+"SC202","Data Science",false,false,false
+"SC203","Data Science",false,false,false
+"SC204","Data Science",false,false,false
+"SC205","Data Science",false,false,false
+"SC206","Computer Science",false,false,false
+"SC207","Computer Science",false,false,false
+"SC208","Computer Science",false,false,false
+"SC209","Computer Science",false,false,false
+"SC210","Computer Science",false,false,false
+"SC211","Computer Science",false,false,false
+"SC212","Computer Science",false,false,false
+"SC213","Computer Science",false,false,false
+"SC214","Computer Science",false,false,false
+"SC215","Computer Science",false,false,false
